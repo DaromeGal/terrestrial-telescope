@@ -1,0 +1,23 @@
+---
+import MiLayout from "../layouts/MiLayout.astro";
+const technologies=[
+    {title:'html', description:'Estructura de un documento web'},
+    {title:'html', description:'Estructura de un documento web'},
+    {title:'css', description:'Estilos para un documento web'},
+    {title:'javascript', description:'Lenguaje de programación para la web'}
+]
+
+---
+<MiLayout>
+    <h1>Listado de tecnologias</h1>
+
+    <ul>
+        {technologies.map((tech) => <li>
+            <h3>{tech.title}</h3>
+            <p>{tech.description}</p>
+        </li>
+            
+        )}
+    </ul>
+
+</MiLayout>
